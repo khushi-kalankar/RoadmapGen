@@ -27,9 +27,20 @@ export default function RoadmapGenerator() {
   };
 
   return (
-    <div className="max-w-4xl mx-auto px-4 py-8 space-y-8">
+    <div className="max-w-5xl mx-auto px-4 py-16 space-y-8">
       {/* Generator Form */}
-      <div className="relative bg-gradient-to-br from-zinc-900/90 to-zinc-950/90 backdrop-blur-sm rounded-3xl p-8 border border-gray-800/50 shadow-2xl transition-all duration-500 hover:shadow-orange-500/5 hover:border-gray-700/70">
+      <div className="relative 
+    rounded-3xl 
+    p-8 
+    border 
+    border-orange-900 
+    bg-gradient-to-br from-zinc-900/90 to-zinc-950/90 
+    backdrop-blur-sm 
+    shadow-[0_0_55px_rgba(243,140,0,0.3)] 
+    hover:shadow-[0_0_105px_rgba(243,140,0,0.5)] 
+    transition-all duration-700 ease-out 
+    focus-within:shadow-[0_0_60px_rgba(255,140,0,0.3)] 
+    focus-within:border-orange-500/40">
         {/* Subtle gradient overlay */}
         <div className="absolute inset-0 bg-gradient-to-br from-orange-500/5 to-transparent rounded-3xl opacity-0 hover:opacity-100 transition-opacity duration-700"></div>
         

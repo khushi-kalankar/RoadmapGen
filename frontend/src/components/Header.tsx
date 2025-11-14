@@ -21,7 +21,7 @@ export default function Header({ activeTab, onTabChange }: HeaderProps) {
             <div className="w-8 h-8 bg-orange-500 rounded-lg flex items-center justify-center">
               <Target className="w-5 h-5 text-white" />
             </div>
-            <h1 className="text-xl font-bold text-white">RoadmapGen</h1>
+            <h1 className="text-xl font-bold text-white">Path4Me</h1>
           </div>
           
           <nav className="flex space-x-1">
